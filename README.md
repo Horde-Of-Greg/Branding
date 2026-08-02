@@ -7,7 +7,7 @@ All the images and vector graphics here are free to be used in any way you want.
 
 ## [HOG Logo](https://github.com/Horde-Of-Greg/Branding/tree/master/HOG)
 
-<p align="center"><img src="https://github.com/Horde-Of-Greg/Branding/blob/master/HOG/logo.png" alt="HOGifactory Logo" height="256"></p>
+<p align="center"><img src="https://github.com/Horde-Of-Greg/Branding/blob/master/HOG/logo.png" alt="HOG Logo" height="256"></p>
 
 ### Credits
 
